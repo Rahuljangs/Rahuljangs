@@ -6,7 +6,7 @@ I’m a data scientist at **IBM**, previously at **Red Hat**. I build search sys
 
 **Sales Assistant** · I built search across 12+ sources for a LangGraph agent that helps sales teams research accounts. I connected reporting tools through MCP and kept Salesforce sessions separate by organization.
 
-**Search infrastructure** · I cut refresh time for 600,000+ document chunks from **26 hours to about 7 hours** by reusing unchanged embeddings. Tuning pgvector brought mean search time from **3.4 s to 1.1 s** across 42 test queries, with about 97% agreement on the top six results.
+**Search infrastructure** · I cut refresh time for an index of 600,000+ document chunks from **4–5 hours to 3–4 minutes** by reusing embeddings for unchanged content. That’s **over 98% less time** and **about 95% lower daily processing costs**. I also tuned pgvector to bring mean search time from **3.4 s to 1.1 s** across 42 test queries, with about 97% agreement on the top six results.
 
 **ADLC Agent** · I built a local coding agent that reads a Jira ticket, looks up past engineering decisions and proposes a plan. After approval, it writes and tests a patch in an isolated Docker workspace.
 
