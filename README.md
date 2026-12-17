@@ -1,19 +1,51 @@
-![Rahul Jangir — Data Scientist working on LLM inference, retrieval and quantum computing](assets/rahul-jangir.png)
+![Pink morning light on snow-covered peaks above a still mountain lake](assets/alpenglow.jpg)
 
-I’m a data scientist at **IBM**, previously at **Red Hat**. I build AI agents that search technical documentation and show where an answer came from.
+I’m a data scientist at **IBM**, previously at **Red Hat**. I build search systems and AI agents in Python. Lately I’ve been exploring how to restart a language model without making it read the same prompt twice.
 
-## [Qubience](https://qubience.com/) · Quantum error mitigation
+## <img src="assets/peaks.svg" width="32" height="32" align="absmiddle" alt=""> At work
 
-I built Qubience so you can see how error mitigation changes a quantum circuit’s results. Pass in measurement counts through the Python SDK or HTTP API, then compare the raw and mitigated distributions side by side.
+**Sales Assistant** · I built search across 12+ sources for a LangGraph agent that helps sales teams research accounts. I connected reporting tools through MCP and kept Salesforce sessions separate by organization.
 
-[Try the quickstart](https://qubience.com/docs) · [Explore the benchmarks](https://qubience.com/benchmarks) · [Get the Python SDK](https://pypi.org/project/qubience/)
+**Search infrastructure** · I cut refresh time for 600,000+ document chunks from **26 hours to about 7 hours** by reusing unchanged embeddings. Tuning pgvector brought mean search time from **3.4 s to 1.1 s** across 42 test queries, with about 97% agreement on the top six results.
 
-## Questions behind my open-source work
+**ADLC Agent** · I built a local coding agent that reads a Jira ticket, looks up past engineering decisions and proposes a plan. After approval, it writes and tests a patch in an isolated Docker workspace.
 
-- **[ContextLoft](https://github.com/Rahuljangs/contextloft)** — How much of a prompt can a model reuse after a restart? [Run the offline demo](https://github.com/Rahuljangs/contextloft#install-and-try-it).
-- **[AtomicRAG](https://github.com/Rahuljangs/atomicrag)** — What if the answer needs facts from two documents? [See the 500-question evaluation](https://github.com/Rahuljangs/agentic-graph-rag/blob/main/results/hotpotqa/evaluation_summary.json).
-- **[QueryTessera](https://github.com/Rahuljangs/querytessera)** — Can the questions a passage answers make it easier to find? [Replay the TechQA study](https://github.com/Rahuljangs/querytessera/blob/main/examples/techqa/querytessera_public_demo.ipynb).
-- **[WASP](https://github.com/Rahuljangs/wasp-llm)** — How does one token narrow 1,024 experts down to 64 candidates? [Read the router](https://github.com/Rahuljangs/wasp-llm/blob/main/root/core/routing.py).
-- **[Image Evidence 3D](https://github.com/Rahuljangs/image-evidence-3d)** — How do two camera views give us depth? [Try a two-point example](https://github.com/Rahuljangs/image-evidence-3d/blob/main/examples/offline_geometry.py).
+<details>
+<summary>Earlier work and background</summary>
 
-[Connect on LinkedIn](https://www.linkedin.com/in/rahul-jangir-/)
+I started at Red Hat as a data science apprentice, where I built an assistant that helped security reviewers match known vulnerabilities to software components. Before that, I interned in AI research at SwitchOFF and software development at Bosch, and took on freelance data engineering projects.
+
+I studied computer science and engineering with a focus on AI and machine learning at REVA University, graduating in 2024.
+
+</details>
+
+## <img src="assets/plane.svg" width="32" height="32" align="absmiddle" alt=""> Projects
+
+**Retrieval and inference**
+
+- [**ContextLoft**](https://github.com/Rahuljangs/contextloft) restores a model’s KV cache after a restart when the prompt prefix matches. [Demo](https://github.com/Rahuljangs/contextloft#install-and-try-it)
+- [**QueryTessera**](https://github.com/Rahuljangs/querytessera) indexes passages by the questions they answer and returns the source text. [Notebook](https://github.com/Rahuljangs/querytessera/blob/main/examples/techqa/querytessera_public_demo.ipynb)
+- [**AtomicRAG**](https://github.com/Rahuljangs/atomicrag) connects facts across documents through shared entities. [500-question comparison](https://github.com/Rahuljangs/agentic-graph-rag/blob/main/results/hotpotqa/evaluation_summary.json).
+- [**WASP Runtime**](https://github.com/Rahuljangs/wasp-runtime) tests how converting dense layers to sparse ones affects GPT-2’s predictions.
+- [**Reach Research**](https://github.com/Rahuljangs/reach-research) extracts text from web pages and PDFs while preserving its source.
+
+**Beyond language models**
+
+- [**Image Evidence 3D**](https://github.com/Rahuljangs/image-evidence-3d) measures objects in photos and reconstructs depth from two camera views.
+- [**Qubience**](https://qubience.com/) lets you compare quantum circuit results before and after error mitigation.
+- [**ReeKnee**](https://github.com/Rahuljangs/ReKnee) is a mobile prototype for tracking ACL recovery, exercises and reminders.
+
+## <img src="assets/journal.svg" width="32" height="32" align="absmiddle" alt=""> Research, talks and writing
+
+I co-authored [**Behavioral Memory for Tool Orchestration**](https://theioes.org/conference/ijcaci2026/page/ijcaci-2026-program-schedule#:~:text=Behavioral%20Memory%20for%20Tool%20Orchestration) with Mehvash Khan and Harsh Kumar. The paper, accepted at **IJCACI 2026**, explores how an agent can plan its next tool call using examples that worked before.
+
+At [Data Science Summit AI 2026](https://ml.dssconf.pl/#agenda), I co-presented *Graph Meets Agent* and *The Self-Evolving Orchestrator*.
+
+- [Can a RAG index find its own evidence?](https://medium.com/@rahuljangir2992/source-echo-audit-can-your-rag-index-find-its-own-evidence-d68ccf544537)
+- [Merging noisy text chunks in a RAG pipeline](https://medium.com/@rahuljangir2992/semantic-chunk-merging-a-different-approach-to-handling-noisy-unordered-data-in-rag-pipelines-ed3bd38f4599)
+- [Generating questions to improve semantic search](https://medium.com/@rahuljangir2992/enhancing-semantic-search-accuracy-with-synthetic-question-generation-dadd97c99553)
+- [Extracting tables and text from PDFs with Docling and Unstructured](https://medium.com/@rahuljangir2992/docling-or-unstructured-choosing-the-right-ai-for-extracting-tables-and-text-from-pdfs-ec875aafb459)
+
+---
+
+[LinkedIn](https://www.linkedin.com/in/rahul-jangir-/) &nbsp; · &nbsp; [Medium](https://medium.com/@rahuljangir2992) &nbsp; · &nbsp; [All repositories](https://github.com/Rahuljangs?tab=repositories)
